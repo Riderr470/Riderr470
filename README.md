@@ -101,8 +101,8 @@ STATUS       ▸ 🟢 Open to work
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Riderr470&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FF2D20&icon_color=42B883&text_color=C9D1D9&ring_color=FF2D20&include_all_commits=true" alt="stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Riderr470&layout=compact&hide_border=true&bg_color=0D1117&title_color=FF2D20&text_color=C9D1D9&langs_count=6" alt="top langs" />
+<!-- <img height="180" src="https://github-readme-stats.vercel.app/api?username=Riderr470&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FF2D20&icon_color=42B883&text_color=C9D1D9&ring_color=FF2D20&include_all_commits=true" alt="stats" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Riderr470&layout=compact&hide_border=true&bg_color=0D1117&title_color=FF2D20&text_color=C9D1D9&langs_count=6" alt="top langs" /> -->
 
 <img width="100%" src="https://streak-stats.demolab.com?user=Riderr470&hide_border=true&background=0D1117&ring=FF2D20&fire=FF2D20&currStreakNum=42B883&currStreakLabel=42B883&sideNums=C9D1D9&sideLabels=C9D1D9&dates=8B949E" alt="streak" />
 
